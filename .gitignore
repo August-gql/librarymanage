@@ -1,0 +1,26 @@
+# Visual Studio / MSBuild 临时与构建产物
+.vs/
+x64/
+Debug/
+Release/
+ipch/
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.exe
+*.tlog
+*.log
+*.lastbuildstate
+*.VC.db
+*.VC.opendb
+*.aps
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# 编辑器 / 系统
+*.swp
+Thumbs.db
+.DS_Store

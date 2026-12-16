@@ -1,0 +1,15 @@
+# 图书馆管理系统样例数据备份（v2；菜单 12 可导入本文件）
+[BOOKS]
+6
+PaperBook 1 "978-7-111-33333-1" "C++ Primer 中文版" "Stanley Lippman" "人民邮电出版社" 2019 99.5 1 1 3 1796285670 "A-3 书架" 880 1
+PaperBook 2 "978-7-111-44444-2" "数据结构与算法分析" "Weiss" "机械工业出版社" 2018 68 0 -1 2 0 "B-1 书架" 512 0
+PaperBook 3 "978-7-111-55555-3" "深入理解计算机系统" "Randal Bryant" "机械工业出版社" 2020 139 0 -1 0 0 "B-2 书架" 737 1
+EBook 4 "978-0-13-382800-3" "Effective Modern C++" "Scott Meyers" "O'Reilly" 2015 78.5 1 3 1 1779437670 "https://example.com/effective-modern-cpp.pdf" 8.6 "PDF"
+EBook 5 "978-0-13-235088-4" "Clean Code" "Robert Martin" "Prentice Hall" 2008 66 0 -1 0 0 "https://example.com/clean-code.epub" 3.2 "EPUB"
+EBook 6 "978-7-111-66666-6" "算法导论（电子版）" "Thomas Cormen" "机械工业出版社" 2013 128 0 -1 4 0 "https://example.com/clrs.pdf" 25.4 "PDF"
+[USERS]
+4
+Student 1 "1000000001" "张三" "计算机科学与技术" 0.00 1 1
+Student 2 "1000000002" "李四" "软件工程" 0.00 0
+Teacher 3 "2025001001" "王教授" "计算机学院" 0.00 1 4
+Student 4 "1000000003" "赵六" "人工智能" 0.00 0
